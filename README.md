@@ -1,1 +1,0 @@
-# Melhor-Joiner-kid-bengala
